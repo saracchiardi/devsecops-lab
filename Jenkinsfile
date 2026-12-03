@@ -39,7 +39,7 @@ pipeline {
                 dependencyCheck(
                     odcInstallation: 'Dependency-Check',
                     nvdCredentialsId: 'nvd-api-key',
-                    additionalArguments: '--scan . --format ALL --out reports/dependency-check --project "DevSecOps Flask"'
+                    additionalArguments: '--scan . --enableExperimental --format ALL --out reports/dependency-check --project "DevSecOps Flask"'
                 )
 
                 dependencyCheckPublisher(
