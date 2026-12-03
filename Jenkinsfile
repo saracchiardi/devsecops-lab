@@ -37,7 +37,7 @@ pipeline {
                 sh 'mkdir -p reports/dependency-check'
 
                 dependencyCheck(
-                    odcInstallation: 'DependencyCheck',
+                    odcInstallation: 'Dependency-Check',
                     additionalArguments: '--scan . --format ALL --out reports/dependency-check --project "DevSecOps Flask"'
                 )
 
